@@ -300,7 +300,7 @@
             speedBonus += condition * [0.3,0.65,1][passive-1] + (condition>=10 ? 10 : 0);
             if (condition>=10) ampPercent += 5;
         }
-        if (name==="메이사") speedBonus += condition*[8,9,10][passive-1];
+        if (name==="메이사") speedBonus += condition*[4,6,8][passive-1];
         if (name==="알렉스" && ["양손검","톤파"].includes(character.weapon)) armor += [4,10,16][passive-1];
         if (name==="루크") speedBonus += condition*[3,4,5][passive-1];
         let speed = baseSpeed * (1+speedBonus/100);
